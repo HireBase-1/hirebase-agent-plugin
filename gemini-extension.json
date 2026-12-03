@@ -1,0 +1,10 @@
+{
+  "name": "hirebase",
+  "version": "1.0.0",
+  "description": "Live job postings, hiring companies and job-market numbers from Hirebase. Search jobs, look up companies, and get salary and hiring trends from Gemini CLI.",
+  "mcpServers": {
+    "hirebase": {
+      "httpUrl": "https://mcp.hirebase.org/mcp"
+    }
+  }
+}

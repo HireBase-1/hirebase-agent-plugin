@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "hirebase",
+  "version": "1.0.0",
+  "description": "Live job postings, hiring companies and job-market numbers from Hirebase, for AI agents. Search jobs by title, skill, location, salary or a plain-language query, look up companies, and get salary and hiring trends.",
+  "author": {
+    "name": "Hirebase",
+    "url": "https://www.hirebase.org"
+  },
+  "homepage": "https://www.hirebase.org/docs/mcp-server",
+  "repository": "https://github.com/HireBase-1/hirebase-agent-plugin",
+  "license": "MIT",
+  "keywords": ["jobs", "job-search", "hiring", "recruiting", "companies", "salary", "labor-market", "mcp"]
+}
